@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome</title>
+  </head>
+  <body>
+    <form onsubmit="event.preventDefault(); welcoming(); checkInput();">
+      <input type="text" id="text" placeholder="أسمك" />
+      <input type="submit" value="أكمل" />
+      <p id="message">Welcome User</p>
+    </form>
+    <script src="main.js"></script>
+  </body>
+</html>
